@@ -44,7 +44,7 @@
 ## Waschinterval
 <br>
 
-### Objekt: [smart_wash_params](Objekte.md#smart_wash_params)
+### Objekt: [smart_wash_params](Objekte#smart_wash_params)
 </td>
 </tr></table>
 
