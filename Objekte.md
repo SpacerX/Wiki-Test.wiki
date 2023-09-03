@@ -23,7 +23,7 @@
 <table><thead><tr><th colspan=3 align="left">status</th>
 </tr></thead><tbody>
 <tr><td align="center">0</td><td>?</td><td>?</td></td>
-</tr></tbody></table><p align="center"><a href="#">top</a></p>
+</tr></tbody></table><p align="center"><a href="#">>top</a></p>
 <hr>
 
 <a id="B"><!-- ********************************************************************************** -->
@@ -53,7 +53,7 @@
 <tr><td align="center">1</td><td>Leicht</td><td>Für saubere oder kleine Wohnung</td>
 <tr><td align="center">2</td><td>Mittel</td><td>Für mittlere Wohnung, ausgewogene Geschwindigkeit/Leistung</td>
 <tr><td align="center">4</td><td>Max</td><td>Für schmutzige oder große Wohnung</td>
-</tr></tbody></table><p align="center"><a href="#">top</a></p>
+</tr></tbody></table><p align="center"><a href="#">>top</a></p>
 <hr>
 
 <!-- ############################################################################################ -->
@@ -75,7 +75,7 @@
 </tr></thead><tbody>
 <tr><td align="center">0</td><td>off</td><td>Automatische Entleerung ausgeschalten</td></td>
 <tr><td align="center">1</td><td>on</td><td>Automatische Entleerung eingeschalten</td>
-</tr></tbody></table><p align="center"><a href="#">top</a></p>
+</tr></tbody></table><p align="center"><a href="#">>top</a></p>
 <hr>
 
 <a id="E"><!-- ********************************************************************************** -->
@@ -132,7 +132,7 @@
 <table><thead><tr><th colspan=3 align="left">wash_interval</th>
 </tr></thead><tbody>
 <tr><td align="center">1200</td><td>in Sekunden</td><td>Zeit zwischen den Moppwäschen</td>
-</tr></tbody></table><p align="center"><a href="#">top</a></p>
+</tr></tbody></table><p align="center"><a href="#">>top</a></p>
 <hr>
 
 <a id="T"><!-- ********************************************************************************** -->
@@ -163,7 +163,7 @@
 <tr><td align="center">0</td><td>Wassersparend</td><td>Für sauber Umgebung, reduzierter Wasserverbrauch</td></td>
 <tr><td align="center">1</td><td>Mittel</td><td>mittlere Reinigungsgeschw. und Leistung</td>
 <tr><td align="center">0</td><td>Intensiv</td><td>Für gelegendlich Tiefenreinigung, hoher Wasserverbrauch<b></td>
-</tr></tbody></table><p align="center"><a href="#">top</a></p>
+</tr></tbody></table><p align="center"><a href="#">>top</a></p>
 <hr>
 
 <a id="X"><!-- ********************************************************************************** -->
@@ -193,7 +193,7 @@
 <tr><td align="center">WERT</td><td>MENUPUNKT</td><td>BESCHREIBUNG</td></td>
 <tr><td align="center">WERT</td><td>MENUPUNKT</td><td>BESCHREIBUNG</td>
 <tr><td align="center">WERT</td><td>MENUPUNKT</td><td>BESCHREIBUNG</td>
-</tr></tbody></table><p align="center"><a href="#">top</a></p>
+</tr></tbody></table><p align="center"><a href="#">>top</a></p>
 <hr>
 
 <!-- Bis hier kopieren -->
