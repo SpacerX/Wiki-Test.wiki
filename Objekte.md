@@ -1,4 +1,8 @@
-[a](a) [b](b) [c](c) [d](d)
+<table align="center"><tr><td><b>
+
+**[a](A) &nbsp; [b](B) &nbsp; [c](C) &nbsp; [d](D) &nbsp; [e](E) &nbsp; [f](F) &nbsp; [g](G) &nbsp; [h](H) &nbsp; [i](I) &nbsp; [j](J) &nbsp; [k](K) &nbsp; [l](L) &nbsp; [m](M) &nbsp; [n](N) &nbsp; [o](O) &nbsp; [p](P) &nbsp; [q](Q) &nbsp; [r](R) &nbsp; [s](S) &nbsp; [t](T) &nbsp; [u](U) &nbsp; [v](V) &nbsp; [w](W) &nbsp; [x](X) &nbsp; [y](Y) &nbsp; [z](Z)**
+
+</b></td></tr></table>
 
 <!-- ############################################################################################ -->
 # app_get_dryer_setting ???
@@ -44,6 +48,9 @@
 <tr><td align="center">4</td><td>Max</td><td>Für schmutzige oder große Wohnung</td>
 </tr></tbody></table>
 <hr>
+
+<!-- ******************************************************************************************** -->
+<a id="D">
 
 <!-- ############################################################################################ -->
 # dust_collection_switch_status
