@@ -193,7 +193,7 @@
 <tr><td align="center">WERT</td><td>MENUPUNKT</td><td>BESCHREIBUNG</td></td>
 <tr><td align="center">WERT</td><td>MENUPUNKT</td><td>BESCHREIBUNG</td>
 <tr><td align="center">WERT</td><td>MENUPUNKT</td><td>BESCHREIBUNG</td>
-</tr></tbody></table>
+</tr></tbody></table><span align="right"><a href="_top">top</a></span>
 <hr>
 
 <!-- Bis hier kopieren -->
